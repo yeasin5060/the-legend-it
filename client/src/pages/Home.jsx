@@ -4,6 +4,7 @@ import EmpowermentIntroduction from '../components/Home/EmpowermentIntroduction'
 import EmpowermentJourney from '../components/Home/EmpowermwntJourney'
 import LearningEcosystem from '../components/Home/LearningEcosystem'
 import ServiceEcosystem from '../components/Home/ServiceEcosystem'
+import ImpactMetrics from '../components/Home/ImpactMetrics'
 
 const Home = () => {
   return (
@@ -13,6 +14,7 @@ const Home = () => {
       <EmpowermentJourney/>
       <LearningEcosystem/>
       <ServiceEcosystem/>
+      <ImpactMetrics/>
     </div>
   )
 }
