@@ -1,8 +1,11 @@
 import React from 'react'
+import HeroSection from '../components/About/HeroSection'
 
 const About = () => {
   return (
-    <div>About</div>
+    <div>
+      <HeroSection/>
+    </div>
   )
 }
 
