@@ -26,7 +26,7 @@ const EmpowermentIntroduction = () => {
   return (
     <section
       id="empowerment"
-      className="bg-[#fbf9fb] px-5 py-20 lg:px-8 lg:py-24"
+      className="bg-[#fbf9fb] px-5 py-10 lg:px-8 lg:py-24"
     >
       <div className="mx-auto max-w-[1280px]">
 
