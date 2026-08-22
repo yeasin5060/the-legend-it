@@ -5,7 +5,7 @@ import { assets } from "../assets/assets";
 const Footer = () => {
   return (
     <footer className="w-full border-t border-gray-200 bg-[#e9e7e9]">
-      <div className="mx-auto grid max-w-[1280px] grid-cols-1 gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-16 lg:px-8">
+      <div className="mx-auto grid container grid-cols-1 gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-16 lg:px-8">
         
         {/* Brand */}
         <div className="flex flex-col">

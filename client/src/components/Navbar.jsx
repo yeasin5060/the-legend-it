@@ -19,7 +19,7 @@ const Navbar = () => {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-gray-200 bg-white/95 backdrop-blur-md">
-      <nav className="mx-auto flex h-[70px] max-w-[1280px] items-center justify-between px-5 lg:px-8">
+      <nav className="mx-auto flex h-[70px] container items-center justify-between px-5 lg:px-8">
 
         {/* ================= Logo ================= */}
         <NavLink
