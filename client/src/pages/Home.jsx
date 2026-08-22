@@ -6,6 +6,7 @@ import LearningEcosystem from '../components/Home/LearningEcosystem'
 import ServiceEcosystem from '../components/Home/ServiceEcosystem'
 import ImpactMetrics from '../components/Home/ImpactMetrics'
 import CommunitySection from '../components/Home/CommunitySection'
+import FinalCTA from '../components/Home/FinalCTA'
 
 const Home = () => {
   return (
@@ -17,6 +18,7 @@ const Home = () => {
       <ServiceEcosystem/>
       <ImpactMetrics/>
       <CommunitySection/>
+      <FinalCTA/>
     </div>
   )
 }
