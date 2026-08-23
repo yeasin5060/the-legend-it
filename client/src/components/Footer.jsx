@@ -114,10 +114,9 @@ const Footer = () => {
           </div>
 
           <p className="mt-6 text-[14px] leading-5 text-[#55545a]">
-            © 2024 THE LEGEND IT. All rights reserved.
+            © 2025 THE LEGEND IT. All rights reserved.
           </p>
         </div>
-
       </div>
     </footer>
   );

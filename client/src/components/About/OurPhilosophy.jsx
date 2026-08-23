@@ -39,7 +39,7 @@ const philosophyData = [
 
 const OurPhilosophy = () => {
   return (
-    <section className="min-h-screen w-full bg-[#f8f7f8] px-6 pt-10 pb-30 md:px-10 lg:px-12">
+    <section className="min-h-screen w-full bg-[#f8f7f8] px-6 pt-10 pb-40 md:px-10 lg:px-12">
       <div className="mx-auto max-w-[1280px]">
 
         {/* Subtitle */}

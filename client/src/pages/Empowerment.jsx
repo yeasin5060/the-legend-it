@@ -1,8 +1,11 @@
 import React from 'react'
+import PurposeSection from '../components/Empowerment/PurposeSection'
 
 const Empowerment = () => {
   return (
-    <div>Empowerment</div>
+    <div>
+      <PurposeSection/>
+    </div>
   )
 }
 
